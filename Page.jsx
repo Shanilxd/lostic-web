@@ -18,16 +18,16 @@ function Discord({id, children}) {
 }
 const screenshots = [
     {
-        name: 'Gameplay', file: 'gameplay.png',
-        url: 'https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/f283cd98-1081-4ed5-8c35-e69f4b01f9a3/content-assets/lostic-gameplay/gameplay.png',
-        alt: 'Minecraft character surrounded by pink particles and a glowing circle beside the lostic.wft wordmark.',
-        caption: 'A violet hat, a particle trail, and a glowing circle around your character.'
+        name: 'ClickGUI', file: 'combat-menu.jpg',
+        url: 'assets/combat-menu.jpg',
+        alt: 'lostic.wft Combat menu in-game showing Aim Assist, Auto Crystal, AutoMace, and other modules alongside the armor HUD.',
+        caption: 'Clean dark ClickGUI with Combat, Movement, Player, Exploit, Render, and HUD categories.'
     },
     {
-        name: 'HUD menu', file: 'hud.png',
-        url: 'https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/f283cd98-1081-4ed5-8c35-e69f4b01f9a3/content-assets/lostic-hud/hud.png',
-        alt: 'HUD menu with FPS, inventory, keystrokes, and module list controls.',
-        caption: 'Choose which widgets appear in game and bind them to your keys.'
+        name: 'Cosmetics', file: 'cosmetics.jpg',
+        url: 'assets/cosmetics.jpg',
+        alt: 'lostic.wft Cosmetics menu with toggles for Knives, Jump Circles, Cape, 3D Skins, Wings, Halo, Aura, and Trail.',
+        caption: 'Customize your look with knives, wings, capes, halos, auras, trails, and 3D skins.'
     }
 ];
 function Showcase({remote}) {
