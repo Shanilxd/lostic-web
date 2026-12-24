@@ -1,0 +1,33 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./components";
+
+[data-glow] {
+    --hue: calc(var(--base) + var(--xp, 0) * var(--spread));
+    --spot: var(--x, 50%) var(--y, 50%);
+    --color: hsl(var(--hue) 95% 72%);
+    background: #121213;
+    border: 1px solid #2c2c2e;
+}
+[data-glow]::before, [data-glow]::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    pointer-events: none;
+    border-radius: inherit;
+    opacity: var(--lit, 0);
+    transition: opacity .2s;
+}
+[data-glow]::before {
+    background: radial-gradient(200px at var(--spot), var(--color), transparent);
+    opacity: calc(var(--lit, 0) * .15);
+}
+[data-glow]::after {
+    padding: 2px;
+    background: radial-gradient(165px at var(--spot), white, var(--color) 33%, transparent);
+    mask: linear-gradient(white 0 0) content-box, linear-gradient(white 0 0);
+    mask-composite: exclude;
+}
+@media (prefers-reduced-motion: reduce) {
+    [data-glow]::before, [data-glow]::after { transition: none; }
+}

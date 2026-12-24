@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "targets": {
+    "/": {
+      "targetKind": "existing-ui",
+      "projectId": "f283cd98-1081-4ed5-8c35-e69f4b01f9a3",
+      "activeDraftId": "41ae6183-e616-49de-9cef-86d37082ba37",
+      "designSystemPath": ".superdesign/design-system.md",
+      "referenceIds": [
+        "assets-lostic-minimal.png",
+        "2a27b0f4-00aa-4b1f-aad9-c5e74d209b9c",
+        "4f4d7870-4ce1-4633-8ba0-1c9036dd4a0c"
+      ],
+      "brandAssets": {
+        "logo": {
+          "sourcePath": "assets/lostic-minimal.png",
+          "assetKey": "assets-lostic-minimal.png",
+          "url": "https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/f283cd98-1081-4ed5-8c35-e69f4b01f9a3/brand-assets/assets-lostic-minimal.png/lostic-minimal.png"
+        }
+      },
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "Page.jsx",
+        "styles.css",
+        "site.js",
+        "components/ui/spotlight-card.tsx",
+        "components/ui/spotlight.ts",
+        "tailwind.css"
+      ],
+      "fingerprints": {
+        ".superdesign/design-system.md": "40aea4bd8bf85c6b401680cdcd78753e44793e9cea2d59da0cb47cdffc7a8d83",
+        "Page.jsx": "d75cdfb26ec2c0ebdb251ec5817e54e6cd5e925386fd54d4765b78f79830284b",
+        "styles.css": "0472249a341169d66103abf4f300ad979940dce9a8218a750d1a047252147dd3",
+        "site.js": "b21c5a83e26ae4ce95cffbb7b9134a3112dac2c84e84a1b29b5a7cd59c5a6aae",
+        "components/ui/spotlight-card.tsx": "4674416a78fcc7da35714a3e48364ca023da7a0b72f8d909a0e853569cbff837",
+        "components/ui/spotlight.ts": "73239e0057d17b33c5676b2700c840a92ec7977a410ec09f2ed810362c8ac6ed",
+        "tailwind.css": "42d05586a6820ffd8c89b64fac09e98c4222abeca37e09d3df2be01ac5d5a4b4"
+      },
+      "components": [],
+      "drafts": {
+        "41ae6183-e616-49de-9cef-86d37082ba37": {
+          "title": "lostic.wft | Performance Fabric Client",
+          "visualDirection": "Monochrome editorial with interactive controls",
+          "currentVersion": 8
+        }
+      },
+      "updatedAt": "2026-12-20T15:59:46.7588762Z"
+    }
+  }
+}
