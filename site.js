@@ -152,3 +152,53 @@ function createParticleLogo(container) {
     showLogo();
 }
 createParticleLogo(document.querySelector('.particle-logo'));
+
+// Interactive hero ClickGUI preview
+const guiShell = document.querySelector('.gui-shell');
+if (guiShell) {
+    const catButtons = [...guiShell.querySelectorAll('[data-gui-cat]')];
+    const moduleCards = [...guiShell.querySelectorAll('[data-gui-module-cat]')];
+    const titleEl = guiShell.querySelector('[data-gui-title]');
+    const searchInput = guiShell.querySelector('.gui-search input');
+    const themeBtn = guiShell.querySelector('[data-gui-theme-btn]');
+    let currentCat = catButtons[0]?.dataset.guiCat || 'Combat';
+
+    function syncGui() {
+        const query = (searchInput?.value || '').trim().toLowerCase();
+        if (titleEl) titleEl.textContent = query ? 'Search' : currentCat;
+        moduleCards.forEach(card => {
+            const matchCat = card.dataset.guiModuleCat === currentCat;
+            const matchQuery = !query || card.dataset.guiModuleName.includes(query);
+            card.hidden = query ? !matchQuery : !matchCat;
+        });
+    }
+
+    catButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            currentCat = btn.dataset.guiCat;
+            if (searchInput) searchInput.value = '';
+            catButtons.forEach(b => {
+                const active = b === btn;
+                b.classList.toggle('active', active);
+                b.setAttribute('aria-selected', String(active));
+            });
+            syncGui();
+        });
+    });
+
+    searchInput?.addEventListener('input', syncGui);
+
+    moduleCards.forEach(card => {
+        card.addEventListener('click', () => {
+            const next = !card.classList.contains('on');
+            card.classList.toggle('on', next);
+            card.setAttribute('aria-pressed', String(next));
+        });
+    });
+
+    themeBtn?.addEventListener('click', () => {
+        const nextLight = guiShell.dataset.guiTheme !== 'light';
+        guiShell.dataset.guiTheme = nextLight ? 'light' : 'dark';
+        themeBtn.setAttribute('aria-pressed', String(nextLight));
+    });
+}
