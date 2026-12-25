@@ -2,6 +2,13 @@
 @import "tailwindcss/utilities.css" layer(utilities) source(none);
 @source "./components";
 
+@theme inline {
+    --color-background: #0f0f10;
+    --color-foreground: #f4f4f5;
+    --color-ring: #1fa87a;
+    --color-destructive: #ef4444;
+}
+
 [data-glow] {
     --hue: calc(var(--base) + var(--xp, 0) * var(--spread));
     --spot: var(--x, 50%) var(--y, 50%);
