@@ -202,3 +202,17 @@ if (guiShell) {
         themeBtn.setAttribute('aria-pressed', String(nextLight));
     });
 }
+
+// One-click copy chips in the quickstart install cards
+document.querySelectorAll('[data-copy]').forEach(btn => {
+    const label = btn.textContent;
+    btn.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(btn.dataset.copy);
+            btn.textContent = 'Copied!';
+            setTimeout(() => { btn.textContent = label; }, 1400);
+        } catch {
+            btn.textContent = label;
+        }
+    });
+});
